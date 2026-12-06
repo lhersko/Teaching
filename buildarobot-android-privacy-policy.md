@@ -1,6 +1,6 @@
 # Privacy Policy: Build a Robot (Android)
 
-Last updated: 25 November 2026
+Last updated: 06 December 2026
 
 Build a Robot is a single-player game with no account sign-up, no ads and no user tracking. It does collect a small amount of anonymous technical and usage information, described in full below.
 
