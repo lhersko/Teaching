@@ -1,6 +1,6 @@
 # Privacy Policy: Build a Robot (Android)
 
-Last updated: 06 December 2026
+Last updated: 26 December 2026
 
 Build a Robot is a single-player game with no account sign-up, no ads and no user tracking. It does collect a small amount of anonymous technical and usage information, described in full below.
 
@@ -35,7 +35,7 @@ You can object to this processing at any time by contacting me at lstmnspprt@gma
 
 Your game progress is saved locally on your device, in the app's own private storage. Uninstalling the game deletes it from the device.
 
-If you are signed in to Google Play Games, your save file also syncs through Play Saved Games so your progress follows you between your own devices. That data sits in your personal Google account under Google's privacy policy; it is not sent to me and I cannot read it.
+If you are signed in to Google Play Games, your save file also syncs through Play Saved Games so your progress follows you between your own devices. That data sits in your personal Google account under Google's privacy policy; it is not sent to me and I cannot read it. If Android backup is turned on for your Google account, Android may also include your save and settings in that backup and restore them when you set up a new phone or reinstall the game. That backup sits in your personal Google account too; it is not sent to me and I cannot read it.
 
 If you use Google Play Games, your achievements and leaderboard entries are handled by Google under Google's privacy policy. I receive no personal information from Play Games.
 
